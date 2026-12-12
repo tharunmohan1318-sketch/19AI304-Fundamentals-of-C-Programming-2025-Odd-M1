@@ -53,9 +53,9 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
-# Ex.No:2 10/10/2026
+# Ex.No:2 
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -98,9 +98,9 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
-# Ex.No:3 10/10/2026
+# Ex.No:3 
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
